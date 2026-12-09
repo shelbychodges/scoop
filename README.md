@@ -1,4 +1,4 @@
-# STA Social Scoop
+# SHG Social Scoop
 
 Confirmed public events across St. Johns County, FL, by Shelby Hodges, Shelby Hodges Group, Keller Williams Atlantic Partners St. Augustine.
 

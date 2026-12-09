@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>STA Social Scoop by Shelby Hodges</title>
+<title>SHG Social Scoop by Shelby Hodges</title>
 <meta name="claude:search" content="A mobile events calendar app listing local public events by day, with search, filters, saved plans, a month calendar, live music and venue pages. Teal branded, installable like a phone app.">
 <meta name="description" content="Confirmed events across St. Johns County, updated weekly. By Shelby Hodges.">
 <meta name="theme-color" content="#016D77">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Social Scoop">
+<meta name="apple-mobile-web-app-title" content="SHG Scoop">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -109,7 +109,7 @@ footer{font-size:12px;color:var(--muted);text-align:center;padding:24px 10px 10p
 <body>
 <header class="top"><div class="wrap">
   <div class="who"><img src="shelby.jpg" alt="Shelby Hodges" width="44" height="44"><div>by <b>Shelby Hodges</b><br>Shelby Hodges Group</div></div>
-  <h1 id="appname">STA Social Scoop</h1>
+  <h1 id="appname">SHG Social Scoop</h1>
   <div class="cities" id="cities"></div>
   <div class="count" id="count"></div>
   <div class="a2hs" id="a2hs"><span>Add this to your Home Screen: tap Share, then Add to Home Screen.</span><button aria-label="Dismiss" onclick="hideA2HS()">&times;</button></div>
@@ -148,7 +148,7 @@ footer{font-size:12px;color:var(--muted);text-align:center;padding:24px 10px 10p
       <button class="btn" type="submit">Send it</button>
     </form></div>
   <div class="panel" id="signup" hidden><h3>Weekend picks by email</h3><p>One short email on Thursdays with the weekend's best. Unsubscribe anytime.</p><div id="mlform"></div></div>
-  <div class="panel"><h3>Share the app</h3><p>Know someone who's always asking what's going on this weekend?</p><button class="btn" onclick="shareApp()">Share STA Social Scoop</button></div>
+  <div class="panel"><h3>Share the app</h3><p>Know someone who's always asking what's going on this weekend?</p><button class="btn" onclick="shareApp()">Share SHG Social Scoop</button></div>
 </section>
 <footer id="footer"></footer>
 </main>
@@ -313,7 +313,7 @@ const A=M.agent;$('#mv-name').textContent=A.name+', '+A.title;const ph=$('#mv-ph
 $('#footer').innerHTML='Made by '+esc(A.name)+', '+esc(A.title)+', '+esc(A.team)+'.<br>'+esc(A.brokerage)+'.<br>Times change, so check the event page before you go. Listings come from public event pages; not an endorsement.<br>Last updated '+esc(longDate(parse(M.updated)))+'.<br>Equal Housing Opportunity.';
 
 // add event
-window.submitEvent=function(ev){ev.preventDefault();const f=ev.target;const body='Event for STA Social Scoop:\n'+f.title.value+'\n'+f.when.value+'\n'+f.where.value+'\n'+f.link.value;
+window.submitEvent=function(ev){ev.preventDefault();const f=ev.target;const body='Event for SHG Social Scoop:\n'+f.title.value+'\n'+f.when.value+'\n'+f.where.value+'\n'+f.link.value;
  if(M.codes.formspree){fetch(M.codes.formspree,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)}).then(r=>{toast(r.ok?'Thanks. I will check it and add it.':'That did not send. Try again?');if(r.ok)f.reset()})}
  else{location.href='sms:+1'+A.phone_digits+(/iPhone|iPad/.test(navigator.userAgent)?'&':'?')+'body='+encodeURIComponent(body)}return false};
 

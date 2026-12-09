@@ -1,5 +1,5 @@
 {
- "app_name": "STA Social Scoop",
+ "app_name": "SHG Social Scoop",
  "tagline": "Every confirmed event in St. Johns County, one tap away",
  "cities": ["St. Augustine", "St. Augustine Beach", "Ponte Vedra", "Hastings"],
  "fold_ins": {"St. Augustine": ["Vilano Beach", "Anastasia Island", "World Golf Village", "Elkton"], "St. Augustine Beach": ["Crescent Beach"], "Ponte Vedra": ["Ponte Vedra Beach", "Nocatee", "Palm Valley"], "Hastings": ["Spuds"]},

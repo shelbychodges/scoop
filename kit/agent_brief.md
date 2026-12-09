@@ -1,4 +1,4 @@
-# STA Social Scoop: weekly research brief
+# SHG Social Scoop: weekly research brief
 
 Coverage: all of St. Johns County, FL. Cities in the app and what folds into each:
 - St. Augustine: Vilano Beach, Anastasia Island, World Golf Village, Elkton
