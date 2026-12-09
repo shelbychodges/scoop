@@ -12,7 +12,7 @@ Coverage: all of St. Johns County, FL. Cities in the app and what folds into eac
 - Skip private, members-only, canceled, postponed and online-only events.
 - One record per event. If two sources disagree, trust the organizer's own page.
 - Recurring items (weekly markets, third-Saturday tours) only when a current page states the pattern. Skip Dec 24, 25, 31 and Jan 1 for recurring items unless a page confirms them.
-- Price: write what the page says. If no price is shown, write "See event page". Never assume "Free".
+- Price: open each event detail page and copy its "Admission:" line (many are free). Only if no price is shown, write "See event page". Never assume "Free".
 - Weekly bar nights go in section bar_weekly, library classes in library, city meetings in civic. They stay out of the main list.
 - Read-only on every site. Never RSVP, like, comment, message or sign up.
 - Fair housing: describe events, never areas. No "family-friendly neighborhood", "safe area" or similar anywhere in the app, picks or tip.

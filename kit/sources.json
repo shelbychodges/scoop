@@ -1,17 +1,61 @@
 {
  "updated": "2026-12-09",
  "working": [
-  {"source": "visitstaugustine.com/events/all?page=N", "covers": "Countywide, best single source", "tip": "Pages 0 to 10 cover about 3 months but page numbers shift daily and some fetches return stale cached copies. Check the date range on each page and fill gaps. Also read /events/featured-events?page=0..2."},
-  {"source": "visitstaugustine.com/event/<slug>", "covers": "Single event detail", "tip": "Use to confirm year, time, address and price. Listing pages rarely show price."},
-  {"source": "actionnewsjax.com holiday parade list", "covers": "Seasonal parades", "tip": "Good cross-check for parade dates and start points."},
-  {"source": "songkick.com/venues/1201146-ponte-vedra-concert-hall", "covers": "Ponte Vedra Concert Hall", "tip": "Shows only 5 of many upcoming dates; use as a cross-check, not the main source."}
+  {
+   "source": "visitstaugustine.com/events/all?page=N",
+   "covers": "Countywide, best single source",
+   "tip": "Pages 0 to 10 cover about 3 months but page numbers shift daily and some fetches return stale cached copies. Check the date range on each page and fill gaps. Also read /events/featured-events?page=0..2."
+  },
+  {
+   "source": "visitstaugustine.com/event/<slug>",
+   "covers": "Single event detail",
+   "tip": "Every detail page has an 'Admission:' line. Open it for each event to get the price; listing pages never show it. Many markets, parades, fireworks and walks are free."
+  },
+  {
+   "source": "actionnewsjax.com holiday parade list",
+   "covers": "Seasonal parades",
+   "tip": "Good cross-check for parade dates and start points."
+  },
+  {
+   "source": "songkick.com/venues/1201146-ponte-vedra-concert-hall",
+   "covers": "Ponte Vedra Concert Hall",
+   "tip": "Shows only 5 of many upcoming dates; use as a cross-check, not the main source."
+  }
  ],
  "failed": [
-  {"source": "sjcpls.librarycalendar.com/events/list", "why": "Returned a stale January 2026 copy. Library programs not loaded yet.", "tip": "Try the date-filtered list URL or the branch pages on sjcpls.org next run."},
-  {"source": "fun4firstcoastkids.com month calendar", "why": "St. Johns entries were generic library placeholders with no details.", "tip": "Skip for library; may still help for kids events in later months."},
-  {"source": "news.nocatee.com (Nocatee A Glow)", "why": "Only a 2025 post found. Not listed for 2026 until a current page confirms it.", "tip": "Search Nocatee's own events page for 2026 dates."},
-  {"source": "natja.org / floridashistoriccoast.com holiday press release", "why": "Dates conflict with organizer listings (looks like last year's schedule). Not used.", "tip": "Do not trust for dates."},
-  {"source": "Direct venue/city sites (citystaug.com, cityofsab.org, staugamphitheatre.com, api.weather.gov)", "why": "Blocked from the research environment this run, not by the sites.", "tip": "Retry from a session with open web access; The Events Calendar /wp-json/tribe/events/v1/events trick may work on venue sites."}
+  {
+   "source": "sjcpls.librarycalendar.com/events/list",
+   "why": "Returned a stale January 2026 copy. Library programs not loaded yet.",
+   "tip": "Try the date-filtered list URL or the branch pages on sjcpls.org next run."
+  },
+  {
+   "source": "fun4firstcoastkids.com month calendar",
+   "why": "St. Johns entries were generic library placeholders with no details.",
+   "tip": "Skip for library; may still help for kids events in later months."
+  },
+  {
+   "source": "news.nocatee.com (Nocatee A Glow)",
+   "why": "Only a 2025 post found. Not listed for 2026 until a current page confirms it.",
+   "tip": "Search Nocatee's own events page for 2026 dates."
+  },
+  {
+   "source": "natja.org / floridashistoriccoast.com holiday press release",
+   "why": "Dates conflict with organizer listings (looks like last year's schedule). Not used.",
+   "tip": "Do not trust for dates."
+  },
+  {
+   "source": "Direct venue/city sites (citystaug.com, cityofsab.org, staugamphitheatre.com, api.weather.gov)",
+   "why": "Blocked from the research environment this run, not by the sites.",
+   "tip": "Retry from a session with open web access; The Events Calendar /wp-json/tribe/events/v1/events trick may work on venue sites."
+  }
  ],
- "not_yet_covered": ["Library programs", "City and county meetings", "Restaurant and bar openings", "Eventbrite and Meetup", "Nocatee and St. Johns/Fruit Cove community calendars", "Church public events", "Race sign-up sites"]
+ "not_yet_covered": [
+  "Library programs",
+  "City and county meetings",
+  "Restaurant and bar openings",
+  "Eventbrite and Meetup",
+  "Nocatee and St. Johns/Fruit Cove community calendars",
+  "Church public events",
+  "Race sign-up sites"
+ ]
 }
