@@ -1,28 +1,119 @@
 {
  "app_name": "SHG Social Scoop",
  "tagline": "Every confirmed event in St. Johns County, one tap away",
- "cities": ["St. Augustine", "St. Augustine Beach", "Ponte Vedra", "Hastings"],
- "fold_ins": {"St. Augustine": ["Vilano Beach", "Anastasia Island", "World Golf Village", "Elkton"], "St. Augustine Beach": ["Crescent Beach"], "Ponte Vedra": ["Ponte Vedra Beach", "Nocatee", "Palm Valley"], "Hastings": ["Spuds"]},
- "agent": {"first_name": "Shelby", "name": "Shelby Hodges", "title": "Broker Associate", "team": "Shelby Hodges Group", "brokerage": "Keller Williams Atlantic Partners St. Augustine", "phone": "(904) 671-6552", "phone_digits": "9046716552", "website": "https://shelbyhodgesgroup.com", "email": ""},
- "lat": 29.8946, "lon": -81.3145,
+ "cities": [
+  "St. Augustine",
+  "St. Augustine Beach",
+  "Ponte Vedra",
+  "Hastings"
+ ],
+ "fold_ins": {
+  "St. Augustine": [
+   "Vilano Beach",
+   "Anastasia Island",
+   "World Golf Village",
+   "Elkton"
+  ],
+  "St. Augustine Beach": [
+   "Crescent Beach"
+  ],
+  "Ponte Vedra": [
+   "Ponte Vedra Beach",
+   "Nocatee",
+   "Palm Valley"
+  ],
+  "Hastings": [
+   "Spuds"
+  ]
+ },
+ "agent": {
+  "first_name": "Shelby",
+  "name": "Shelby Hodges",
+  "title": "Broker Associate",
+  "team": "Shelby Hodges Group",
+  "brokerage": "Keller Williams Atlantic Partners St. Augustine",
+  "phone": "(904) 671-6552",
+  "phone_digits": "9046716552",
+  "website": "https://shelbyhodgesgroup.com",
+  "email": ""
+ },
+ "lat": 29.8946,
+ "lon": -81.3145,
  "updated": "2026-12-09",
- "tip": "Saturday is a big one. The Hastings Hometown Christmas Parade rolls down Main Street at 10 a.m., and the Regatta of Lights lights up the bayfront between the Bridge of Lions and the Castillo at 6 p.m. Both are outdoors, so check the forecast strip above.",
+ "tip": "Saturday is a big one. The Hastings Hometown Christmas Parade rolls down Main Street at 10 a.m., and the Regatta of Lights runs along the bayfront from the Bridge of Lions to the Vilano Fishing Pier at 6 p.m. Both are free and outdoors, so check the forecast strip above.",
  "picks": [
-  ["Tommy Emmanuel with Trey Hensley", "2026-12-10", "One of the best acoustic guitarists alive, up close in Ponte Vedra."],
-  ["Music in the Garden at the Lightner", "2026-12-10", "A Thursday evening of music in the museum's courtyard garden."],
-  ["Hastings Hometown Christmas Parade", "2026-12-12", "Small-town floats and candy on Main Street. Free."],
-  ["St. Augustine Beach Holiday Market", "2026-12-12", "Holiday shopping steps from the pier."],
-  ["Una Noche de Navidad and Las Posadas", "2026-12-12", "A Christmas tradition at Mission Nombre de Dios."],
-  ["Regatta of Lights", "2026-12-12", "Lighted boats on the bayfront. Bring a chair."],
-  ["Kidz Entrepreneur Holiday Market", "2026-12-13", "Kids run the booths. Bring cash and patience."],
-  ["Mike Zito", "2026-12-13", "Blues guitar at Cafe Eleven, Sunday or Monday."],
-  ["Community Chanukah Celebration", "2026-12-15", "A community celebration in the Plaza."],
-  ["Holiday Pops with the Ocala Symphony Orchestra", "2026-12-15", "A full orchestra doing the holiday favorites."],
-  ["Jingle Jog 5K Glow Run", "2026-12-18", "An evening 5K with glow sticks."],
-  ["The Nutcracker Ballet", "2026-12-18", "St. Augustine Ballet's run, Dec. 18 to 20."],
-  ["GTM Research Reserve: Beach Exploration", "2026-12-19", "A guided morning on the beach with the reserve's naturalists."],
-  ["A Guitar Outlaw Christmas", "2026-12-19", "Two holiday guitar shows at The Waterworks."]
+  [
+   "Tommy Emmanuel with Trey Hensley",
+   "2026-12-10",
+   "One of the best acoustic guitarists alive, up close in Ponte Vedra."
+  ],
+  [
+   "Music in the Garden at the Lightner",
+   "2026-12-10",
+   "A Thursday evening of music in the museum's courtyard garden."
+  ],
+  [
+   "Hastings Hometown Christmas Parade",
+   "2026-12-12",
+   "Small-town floats and candy on Main Street. Free."
+  ],
+  [
+   "St. Augustine Beach Holiday Market",
+   "2026-12-12",
+   "Holiday shopping steps from the pier."
+  ],
+  [
+   "Una Noche de Navidad and Las Posadas",
+   "2026-12-12",
+   "A Christmas tradition at Mission Nombre de Dios."
+  ],
+  [
+   "Regatta of Lights",
+   "2026-12-12",
+   "Lighted boats on the bayfront. Bring a chair."
+  ],
+  [
+   "Mike Zito",
+   "2026-12-13",
+   "Blues guitar at Cafe Eleven, Sunday or Monday."
+  ],
+  [
+   "Community Chanukah Celebration",
+   "2026-12-15",
+   "A community celebration in the Plaza."
+  ],
+  [
+   "Holiday Pops with the Ocala Symphony Orchestra",
+   "2026-12-15",
+   "A full orchestra doing the holiday favorites."
+  ],
+  [
+   "Jingle Jog 5K Glow Run",
+   "2026-12-18",
+   "An evening 5K with glow sticks."
+  ],
+  [
+   "The Nutcracker Ballet",
+   "2026-12-18",
+   "St. Augustine Ballet's run, Dec. 18 to 20."
+  ],
+  [
+   "GTM Research Reserve: Beach Exploration",
+   "2026-12-19",
+   "A guided morning on the beach with the reserve's naturalists."
+  ],
+  [
+   "A Guitar Outlaw Christmas",
+   "2026-12-19",
+   "Two holiday guitar shows at The Waterworks."
+  ]
  ],
  "openings": [],
- "codes": {"mailerlite_account": "", "mailerlite_form": "", "goatcounter": "", "onesignal": "", "formspree": ""}
+ "codes": {
+  "mailerlite_account": "",
+  "mailerlite_form": "",
+  "goatcounter": "",
+  "onesignal": "",
+  "formspree": ""
+ }
 }
