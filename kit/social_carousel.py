@@ -4,7 +4,7 @@ carousel.json: {"weekend": "Dec. 12 to 13", "slug": "dec-11-13",
   "events": [{"day": "Sat", "date": "Dec 12", "time": "10 AM", "title": "...", "venue": "...",
               "town": "Hastings", "price": "Free", "line": "one plain sentence", "art": "parade|choir|market|boats|music|lights|outdoors|theater", "night": false}]}
 Renders 1080x1350 PNG slides: 01 cover, one slide per event, last closing slide, plus a 1080x1920 story.
-Needs google-chrome. Headshot: shelby.jpg in the repo root.
+Needs google-chrome. Headshot: shelby.jpg in the repo root. Turtle mark: kit/turtle-teal.png and kit/turtle-white.png (cut from the SHG logo).
 """
 import json, os, sys, subprocess, html, shutil
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -12,7 +12,7 @@ E = html.escape
 FONTS = '<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">'
 BASE = """*{box-sizing:border-box;margin:0}body{width:%dpx;height:%dpx;overflow:hidden;font-family:Montserrat,sans-serif;position:relative}
 .serif{font-family:'Cormorant Garamond',serif}.abs{position:absolute}
-.brand{position:absolute;left:80px;top:72px;font-weight:800;font-size:24px;letter-spacing:5px;text-transform:uppercase}
+.brand{position:absolute;left:80px;top:56px;font-weight:800;font-size:24px;letter-spacing:5px;text-transform:uppercase;display:flex;align-items:center;gap:16px}.brand img{width:84px;height:84px}
 .count{position:absolute;right:80px;top:72px;font-weight:700;font-size:24px;letter-spacing:2px;opacity:.8}
 .foot{position:absolute;left:80px;right:80px;bottom:64px;display:flex;align-items:center;gap:20px}
 .foot img{width:84px;height:84px;border-radius:50%;object-fit:cover;border:4px solid currentColor}
@@ -64,7 +64,7 @@ def cover(d, n):
     picks = "".join(f'<div style="display:flex;gap:18px;align-items:baseline;padding:14px 0;border-top:2px solid rgba(14,59,64,.15)"><span style="flex:0 0 190px;font-weight:800;font-size:22px;color:{c["accent"]}">{E(e["day"])} {E(e["time"])}</span><span style="font-weight:700;font-size:27px;color:{c["ink"]}">{E(e["title"])}</span></div>' for e in d["events"])
     return f'''<div class="abs" style="inset:0;background:{c['bg']}"></div>
 <svg class="abs" style="right:-120px;top:-120px" width="560" height="560"><circle cx="280" cy="280" r="250" fill="{c['sun']}" opacity=".9"/><circle cx="280" cy="280" r="250" fill="none" stroke="{c['coral']}" stroke-width="3" stroke-dasharray="4 14" transform="scale(1.12) translate(-30 -30)"/></svg>
-<div class="brand" style="color:{c['accent']}">SHG Social Scoop</div>
+<div class="brand" style="color:{c['accent']}"><img src="{'turtle-white.png' if c is NIGHT else 'turtle-teal.png'}">SHG Social Scoop</div>
 <div class="abs" style="left:80px;top:200px;right:80px">
 <div style="font-weight:700;font-size:30px;color:{c['coral']};letter-spacing:1px">{E(d['weekend'])}</div>
 <h1 class="serif" style="font-size:118px;line-height:.92;color:{c['ink']};margin:18px 0 40px">This weekend<br>in St. Johns<br><i style="color:{c['accent']}">County</i></h1>
@@ -78,7 +78,7 @@ def slide(e, i, n):
     pill = f'<span style="display:inline-block;padding:10px 22px;border-radius:999px;background:{c["sun"] if free else c["sand"]};color:{"#0E3B40" if free else c["ink"]};font-weight:800;font-size:24px">{E(e["price"])}</span>'
     return f'''<div class="abs" style="inset:0;background:{c['bg']}"></div>
 <div class="abs" style="right:40px;top:120px">{art(e.get('art','lights'), c)}</div>
-<div class="brand" style="color:{c['accent']}">SHG Social Scoop</div><div class="count" style="color:{c['ink']}">{i} / {n}</div>
+<div class="brand" style="color:{c['accent']}"><img src="{'turtle-white.png' if c is NIGHT else 'turtle-teal.png'}">SHG Social Scoop</div><div class="count" style="color:{c['ink']}">{i} / {n}</div>
 <div class="abs" style="left:80px;top:190px;width:380px;height:300px;border-radius:28px;background:{c['accent']};color:#fff;padding:34px 36px">
 <div style="font-weight:800;font-size:30px;letter-spacing:3px;text-transform:uppercase;opacity:.9">{E(e['day'])}</div>
 <div class="serif" style="font-size:96px;line-height:1;margin-top:6px">{E(e['date'])}</div>
@@ -93,12 +93,13 @@ def slide(e, i, n):
 def closing(d, n):
     c = NIGHT
     return f'''<div class="abs" style="inset:0;background:linear-gradient(170deg,#016D77,#062F35)"></div>
-<div class="brand" style="color:{c['soft']}">SHG Social Scoop</div><div class="count" style="color:#fff">{n} / {n}</div>
+<div class="brand" style="color:{c['soft']}"><img src="{'turtle-white.png' if c is NIGHT else 'turtle-teal.png'}">SHG Social Scoop</div><div class="count" style="color:#fff">{n} / {n}</div>
 <div class="abs" style="left:80px;right:80px;top:230px;color:#fff">
 <h2 class="serif" style="font-size:104px;line-height:.95">Every event.<br><i style="color:{c['soft']}">One link.</i></h2>
 <p style="font-size:32px;line-height:1.45;margin-top:36px;opacity:.92">Times, prices, directions and a daily forecast for everything confirmed in St. Johns County this month.</p>
 <div style="margin-top:44px;display:inline-block;background:#fff;color:#016D77;font-weight:800;font-size:34px;padding:22px 34px;border-radius:999px">Link in bio</div>
 <p style="font-size:22px;margin-top:30px;opacity:.75">Times change, so check the event page before you go.</p></div>
+<img class="abs" src="turtle-white.png" style="right:80px;top:690px;width:300px;opacity:.95">
 {waves(dict(DAY, accent='#3CB9BB', soft='#7FD8D6'),0,180)}
 <div class="foot" style="color:#fff;bottom:220px">'''+f'<img src="shelby.jpg"><div><div class="n">Shelby Hodges, Shelby Hodges Group</div><div class="s">Keller Williams Atlantic Partners St. Augustine</div></div></div>'
 
@@ -107,8 +108,8 @@ def story(d):
     rows = "".join(f'<div style="padding:26px 0;border-top:2px solid rgba(14,59,64,.15);display:flex;gap:24px"><div style="flex:0 0 190px"><div style="font-weight:800;font-size:28px;color:{c["accent"]}">{E(e["day"])} {E(e["time"])}</div><div style="font-size:22px;color:{c["coral"]};font-weight:700;margin-top:4px">{E(e["price"]) if "free" in e["price"].lower() else ""}</div></div><div><div class="serif" style="font-size:50px;line-height:1;color:{c["ink"]};font-weight:700">{E(e["title"])}</div><div style="font-size:24px;color:{c["sub"]};margin-top:8px">{E(e["venue"])}</div></div></div>' for e in d["events"])
     return f'''<div class="abs" style="inset:0;background:{c['bg']}"></div>
 <svg class="abs" style="right:-160px;top:-160px" width="620" height="620"><circle cx="310" cy="310" r="280" fill="{c['sun']}"/></svg>
-<div class="brand" style="color:{c['accent']};top:150px">SHG Social Scoop</div>
-<div class="abs" style="left:80px;right:80px;top:230px"><div style="font-weight:700;font-size:32px;color:{c['coral']}">{E(d['weekend'])}</div>
+<div class="brand" style="color:{c['accent']};top:110px"><img src="{'turtle-white.png' if c is NIGHT else 'turtle-teal.png'}">SHG Social Scoop</div>
+<div class="abs" style="left:80px;right:80px;top:250px"><div style="font-weight:700;font-size:32px;color:{c['coral']}">{E(d['weekend'])}</div>
 <h1 class="serif" style="font-size:124px;line-height:.92;color:{c['ink']};margin:16px 0 40px">This weekend in<br><i style="color:{c['accent']}">St. Johns County</i></h1>{rows}</div>
 <div class="abs" style="left:80px;right:80px;bottom:330px;height:150px;border:3px dashed {c['accent']};border-radius:28px;display:flex;align-items:center;justify-content:center;color:{c['accent']};font-weight:700;font-size:26px;opacity:.7">Put the link sticker here</div>
 {waves(c,0,220)}<div class="foot" style="color:#fff;bottom:26px"><img src="shelby.jpg"><div><div class="n">Shelby Hodges, Shelby Hodges Group</div><div class="s">Keller Williams Atlantic Partners St. Augustine</div></div></div>'''
@@ -123,7 +124,7 @@ def render(body, w, h, out, work):
 if __name__ == "__main__":
     d = json.load(open(sys.argv[1])); out = sys.argv[2]; os.makedirs(out, exist_ok=True)
     work = "/tmp/scoop_render"; os.makedirs(work, exist_ok=True)
-    shutil.copy(os.path.join(ROOT, "shelby.jpg"), os.path.join(work, "shelby.jpg"))
+    for f in ("shelby.jpg", "kit/turtle-teal.png", "kit/turtle-white.png"): shutil.copy(os.path.join(ROOT, f), os.path.join(work, os.path.basename(f)))
     n = len(d["events"]) + 2; slug = d["slug"]
     render(cover(d, n), 1080, 1350, f"{out}/{slug}-01-cover.png", work)
     for i, e in enumerate(d["events"], 2):
