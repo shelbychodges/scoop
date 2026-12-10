@@ -1,0 +1,8 @@
+{"weekend": "Saturday and Sunday, Dec. 12 to 13", "slug": "dec-11-13",
+ "events": [
+  {"day": "Sat", "date": "Dec 12", "time": "10 AM", "title": "Hastings Hometown Christmas Parade", "venue": "Main Street", "town": "Hastings", "price": "Free", "line": "Floats, music, holiday characters and candy, starting at the W.E. Harris Community Center.", "art": "parade"},
+  {"day": "Sat", "date": "Dec 12", "time": "2 PM", "title": "Messiah Sing-Along", "venue": "Memorial Lutheran Church", "town": "St. Augustine", "price": "Free, donations accepted", "line": "The St. Augustine Community Chorus sings Handel's Messiah, and anyone can join in. No tickets needed.", "art": "choir"},
+  {"day": "Sat", "date": "Dec 12", "time": "3 to 7 PM", "title": "St. Augustine Beach Holiday Market", "venue": "St. Johns County Ocean Pier", "town": "St. Augustine Beach", "price": "Free", "line": "Holiday shopping a few steps from the sand.", "art": "market"},
+  {"day": "Sat", "date": "Dec 12", "time": "6 PM", "title": "Regatta of Lights", "venue": "Bayfront, Bridge of Lions to Vilano Pier", "town": "St. Augustine", "price": "Free", "line": "Boats decked in lights parade along the bayfront. Bring a chair.", "art": "boats", "night": true},
+  {"day": "Sun", "date": "Dec 13", "time": "8 PM", "title": "Mike Zito", "venue": "Cafe Eleven", "town": "St. Augustine Beach", "price": "Tickets $38.81 to $55.51", "line": "Blues guitar at Cafe Eleven, Sunday and Monday nights. Doors at 7.", "art": "music", "night": true}
+ ]}
