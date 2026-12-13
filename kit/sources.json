@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-13",
  "working": [
   {
    "source": "visitstaugustine.com/events/all?page=N",
    "covers": "Countywide, best single source",
-   "tip": "Pages 0 to 10 cover about 3 months but page numbers shift daily and some fetches return stale cached copies. Check the date range on each page and fill gaps. Also read /events/featured-events?page=0..2."
+   "tip": "Dec 13 run: pages 6, 8 and 10 were fresh (Dec 26-30, Jan 1-5, Jan 8-12). Pages 0, 7 and 9 came back as stale October copies. Jan 6-7 not confirmed on a fresh listing page this run; fill next run."
   },
   {
    "source": "visitstaugustine.com/event/<slug>",
@@ -25,7 +25,7 @@
  "failed": [
   {
    "source": "sjcpls.librarycalendar.com/events/list",
-   "why": "Returned a stale January 2026 copy. Library programs not loaded yet.",
+   "why": "Dec 13 run: still returned a stale January 2026 copy.",
    "tip": "Try the date-filtered list URL or the branch pages on sjcpls.org next run."
   },
   {
@@ -57,5 +57,8 @@
   "Nocatee and St. Johns/Fruit Cove community calendars",
   "Church public events",
   "Race sign-up sites"
+ ],
+ "notes": [
+  "Dec 13: Community Chanukah Celebration detail page says Tue Dec 8, not Dec 15. Removed. Always recheck dates on the detail page, not only the listing."
  ]
 }

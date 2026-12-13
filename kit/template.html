@@ -177,7 +177,7 @@ const addD=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
 const WD=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],MO=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const longDate=d=>['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][d.getDay()]+', '+MO[d.getMonth()]+' '+d.getDate();
 const TODAY=iso(new Date());
-const CITYC={"St. Augustine":"#016D77","St. Augustine Beach":"#3CB9BB","Ponte Vedra":"#E08A3C","Hastings":"#7A5BB5"};
+const CITYC={"St. Augustine":"#016D77","St. Augustine Beach":"#3CB9BB","Ponte Vedra":"#E08A3C","Hastings":"#7A5BB5","St. Johns":"#B5475B"};
 const ICON={
  "Music":'<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>',
  "Arts & Theater":'<path d="M4 4h16v6a8 8 0 0 1-16 0z"/><path d="M9 9h.01M15 9h.01M9 13a4 4 0 0 0 6 0"/>',
@@ -249,7 +249,7 @@ const venueCount={};main.forEach(e=>{venueCount[e.venue]=(venueCount[e.venue]||0
 // day strip
 const days=[];for(let i=0;i<21;i++)days.push(iso(addD(new Date(),i)));
 const cnt=d=>single.filter(e=>e.date===d).length;
-$('#days').innerHTML=days.map(d=>{const x=parse(d);return '<button class="day" data-d="'+d+'"><div class="w">'+(d===TODAY?'Today':WD[x.getDay()])+'</div><div class="n">'+x.getDate()+'</div><div class="c">'+cnt(d)+' events</div><div class="tmp" data-t="'+d+'"></div></button>'}).join('');
+$('#days').innerHTML=days.map(d=>{const x=parse(d);return '<button class="day" data-d="'+d+'"><div class="w">'+(d===TODAY?'Today':WD[x.getDay()])+'</div><div class="n">'+x.getDate()+'</div><div class="c">'+cnt(d)+(cnt(d)===1?' event':' events')+'</div><div class="tmp" data-t="'+d+'"></div></button>'}).join('');
 document.querySelectorAll('.day').forEach(b=>b.onclick=()=>{DAY=DAY===b.dataset.d?null:b.dataset.d;document.querySelectorAll('.day').forEach(x=>x.classList.toggle('on',x.dataset.d===DAY));renderList();document.getElementById('list').scrollIntoView({behavior:'smooth'})});
 // weather (NWS, US only)
 fetch('https://api.weather.gov/points/'+M.lat+','+M.lon).then(r=>r.json()).then(j=>fetch(j.properties.forecast)).then(r=>r.json()).then(j=>{j.properties.periods.filter(p=>p.isDaytime).forEach(p=>{const el=document.querySelector('[data-t="'+p.startTime.slice(0,10)+'"]');if(el)el.textContent=p.temperature+'°'})}).catch(()=>{});
@@ -262,7 +262,7 @@ function renderList(){
   const ol=shown.og?og.length:3;$('#ongoing').innerHTML=og.length?'<div class="dayh"><h3>Running all season</h3><span>'+og.length+'</span></div>'+og.slice(0,ol).map(e=>card(e)).join('')+(og.length>ol?'<button class="showall" data-sa="og">Show all '+og.length+' seasonal events</button>':''):'';
   const g={};ev.forEach(e=>{(g[e.date]=g[e.date]||[]).push(e)});
   const ks=Object.keys(g).sort();
-  $('#list').innerHTML=ks.length?ks.map(d=>{const arr=g[d].sort((a,b)=>score(b)-score(a));const lim=shown[d]?arr.length:12;return '<div class="dayh"><h3>'+(d===TODAY?'Today':longDate(parse(d)))+'</h3><span>'+arr.length+' events</span></div>'+arr.slice(0,lim).map(e=>card(e)).join('')+(arr.length>lim?'<button class="showall" data-sa="'+d+'">Show all '+arr.length+'</button>':'')}).join(''):(og.length?'':'<div class="empty">Nothing here. Try clearing a filter.</div>');
+  $('#list').innerHTML=ks.length?ks.map(d=>{const arr=g[d].sort((a,b)=>score(b)-score(a));const lim=shown[d]?arr.length:12;return '<div class="dayh"><h3>'+(d===TODAY?'Today':longDate(parse(d)))+'</h3><span>'+arr.length+(arr.length===1?' event':' events')+'</span></div>'+arr.slice(0,lim).map(e=>card(e)).join('')+(arr.length>lim?'<button class="showall" data-sa="'+d+'">Show all '+arr.length+'</button>':'')}).join(''):(og.length?'':'<div class="empty">Nothing here. Try clearing a filter.</div>');
 }
 renderList();
 

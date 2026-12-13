@@ -5,7 +5,8 @@
   "St. Augustine",
   "St. Augustine Beach",
   "Ponte Vedra",
-  "Hastings"
+  "Hastings",
+  "St. Johns"
  ],
  "fold_ins": {
   "St. Augustine": [
@@ -24,6 +25,11 @@
   ],
   "Hastings": [
    "Spuds"
+  ],
+  "St. Johns": [
+   "Fruit Cove",
+   "Julington Creek",
+   "St. Johns"
   ]
  },
  "agent": {
@@ -39,73 +45,78 @@
  },
  "lat": 29.8946,
  "lon": -81.3145,
- "updated": "2026-12-09",
- "tip": "Saturday is a big one. The Hastings Hometown Christmas Parade rolls down Main Street at 10 a.m., and the Regatta of Lights runs along the bayfront from the Bridge of Lions to the Vilano Fishing Pier at 6 p.m. Both are free and outdoors, so check the forecast strip above.",
+ "updated": "2026-12-13",
+ "tip": "Next weekend is packed with holiday music: the Nutcracker runs Friday through Sunday at Lewis Auditorium, and the Community Chorus sings at the Cathedral Basilica Saturday night and Sunday afternoon. Both are ticketed, so check prices on the event pages before you go.",
  "picks": [
-  [
-   "Tommy Emmanuel with Trey Hensley",
-   "2026-12-10",
-   "One of the best acoustic guitarists alive, up close in Ponte Vedra."
-  ],
-  [
-   "Music in the Garden at the Lightner",
-   "2026-12-10",
-   "A Thursday evening of music in the museum's courtyard garden."
-  ],
-  [
-   "Hastings Hometown Christmas Parade",
-   "2026-12-12",
-   "Small-town floats and candy on Main Street. Free."
-  ],
-  [
-   "St. Augustine Beach Holiday Market",
-   "2026-12-12",
-   "Holiday shopping steps from the pier."
-  ],
-  [
-   "Una Noche de Navidad and Las Posadas",
-   "2026-12-12",
-   "A Christmas tradition at Mission Nombre de Dios."
-  ],
-  [
-   "Regatta of Lights",
-   "2026-12-12",
-   "Lighted boats on the bayfront. Bring a chair."
-  ],
-  [
-   "Mike Zito",
-   "2026-12-13",
-   "Blues guitar at Cafe Eleven, Sunday or Monday."
-  ],
-  [
-   "Community Chanukah Celebration",
-   "2026-12-15",
-   "A community celebration in the Plaza."
-  ],
   [
    "Holiday Pops with the Ocala Symphony Orchestra",
    "2026-12-15",
-   "A full orchestra doing the holiday favorites."
+   "The Ocala Symphony Orchestra's Holiday Pops at Flagler's Lewis Auditorium."
+  ],
+  [
+   "Wednesday Pier Farmers Market",
+   "2026-12-16",
+   "The weekly market at the St. Johns County Ocean Pier. Free."
+  ],
+  [
+   "Eric Johanson",
+   "2026-12-18",
+   "Blues rock in the Cafe Eleven listening room."
   ],
   [
    "Jingle Jog 5K Glow Run",
    "2026-12-18",
-   "An evening 5K with glow sticks."
+   "A nighttime 5K plus a one-mile fun run, with glow sticks."
   ],
   [
    "The Nutcracker Ballet",
    "2026-12-18",
-   "St. Augustine Ballet's run, Dec. 18 to 20."
+   "The St. Augustine Ballet's Nutcracker, four shows through Sunday."
   ],
   [
    "GTM Research Reserve: Beach Exploration",
    "2026-12-19",
-   "A guided morning on the beach with the reserve's naturalists."
+   "A free naturalist-led beach walk. Parking is $3."
+  ],
+  [
+   "Amphitheatre Farmers Market",
+   "2026-12-19",
+   "Saturday morning market at the Amp. Free to walk in."
   ],
   [
    "A Guitar Outlaw Christmas",
    "2026-12-19",
-   "Two holiday guitar shows at The Waterworks."
+   "Holiday guitar at the Waterworks, two shows Saturday."
+  ],
+  [
+   "St. Augustine Community Chorus Holiday Concert",
+   "2026-12-19",
+   "Choral holiday music inside the Cathedral Basilica."
+  ],
+  [
+   "Santa's Silent Disco",
+   "2026-12-19",
+   "A headphone dance party at Ancient City Farmstead, 8 to 11 p.m."
+  ],
+  [
+   "Nights of Lights Under the Sea",
+   "2026-12-19",
+   "The aquarium lit up for the season on Saturday evenings."
+  ],
+  [
+   "Tolomato Cemetery Tour",
+   "2026-12-19",
+   "A free third-Saturday history tour. Donations welcome."
+  ],
+  [
+   "Farmers Market at the Classic Car Museum",
+   "2026-12-20",
+   "Sunday market with the car museum next door. Free."
+  ],
+  [
+   "Market at Wobbly Whale",
+   "2026-12-26",
+   "A post-Christmas market at the Wobbly Whale. Free."
   ]
  ],
  "openings": [],
