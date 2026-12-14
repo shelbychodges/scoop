@@ -36,6 +36,9 @@ def art(kind, c):
 <path d="M80 -150 L80 -10 L20 -10Z" fill="none" stroke="{s['sun']}" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/><path d="M80 -150 L80 -10 L150 -10Z" fill="none" stroke="{s['coral']}" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
 {''.join(f'<circle cx="{80-60*t/7}" cy="{-150+140*t/7}" r="5" fill="{s["sun"]}"/><circle cx="{80+70*t/7}" cy="{-150+140*t/7}" r="5" fill="{s["coral"]}"/>' for t in range(1,8))}</g>'''
         return f'<svg width="520" height="520" viewBox="0 0 520 520">{stars}<circle cx="430" cy="120" r="46" fill="{s["sun"]}" opacity=".9"/>{boat(40,380,1.1)}{boat(280,420,.8)}<path d="M0 440 Q130 420 260 440 T520 440 V520 H0Z" fill="{s["accent"]}" opacity=".5"/><path d="M0 470 Q130 450 260 470 T520 470 V520 H0Z" fill="{s["accent"]}"/></svg>'
+    if kind == "beach":
+        oats = "".join(f'<path d="M{x} 430 Q{x+6} 360 {x+18} 300" stroke="{s['soft']}" stroke-width="5" fill="none" stroke-linecap="round"/><ellipse cx="{x+20}" cy="296" rx="7" ry="16" fill="{s['sun']}" transform="rotate(25 {x+20} 296)"/>' for x in (40,80,120,420,460))
+        return f'<svg width="520" height="520" viewBox="0 0 520 520"><circle cx="300" cy="170" r="90" fill="{s["sun"]}"/><path d="M0 330 Q130 300 260 330 T520 330 V520 H0Z" fill="{s["accent"]}" opacity=".45"/><path d="M0 380 Q130 350 260 380 T520 380 V520 H0Z" fill="{s["accent"]}"/><path d="M0 430 Q260 410 520 430 V520 H0Z" fill="{s["sand"]}"/>{oats}<circle cx="300" cy="470" r="12" fill="{s["coral"]}"/></svg>'
     if kind == "parade":
         conf = "".join(f'<rect x="{x}" y="{y}" width="14" height="26" rx="4" fill="{col}" transform="rotate({r} {x} {y})"/>' for x, y, r, col in [(40,60,20,s['sun']),(140,20,-30,s['coral']),(260,70,45,s['soft']),(380,30,-15,s['sun']),(470,90,30,s['coral']),(90,160,-40,s['soft']),(330,150,10,s['coral']),(200,200,60,s['sun']),(440,200,-25,s['soft'])])
         return f'''<svg width="520" height="520" viewBox="0 0 520 520">{conf}<path d="M40 300 Q260 380 480 300" fill="none" stroke="{s['accent']}" stroke-width="6"/>
@@ -90,10 +93,11 @@ def slide(e, i, n):
 <div style="margin-top:26px">{pill}</div></div>
 {waves(c,0,250)}<div class="foot" style="color:#fff;bottom:28px"><img src="shelby.jpg"><div><div class="n">Shelby Hodges, Shelby Hodges Group</div><div class="s">Keller Williams Atlantic Partners St. Augustine</div></div></div>'''
 
-def closing(d, n):
+def closing(d, n, i=None):
+    i = i or n
     c = NIGHT
     return f'''<div class="abs" style="inset:0;background:linear-gradient(170deg,#016D77,#062F35)"></div>
-<div class="brand" style="color:{c['soft']}"><img src="{'turtle-white.png' if c is NIGHT else 'turtle-teal.png'}">SHG Social Scoop</div><div class="count" style="color:#fff">{n} / {n}</div>
+<div class="brand" style="color:{c['soft']}"><img src="{'turtle-white.png' if c is NIGHT else 'turtle-teal.png'}">SHG Social Scoop</div><div class="count" style="color:#fff">{i} / {n}</div>
 <div class="abs" style="left:80px;right:80px;top:230px;color:#fff">
 <h2 class="serif" style="font-size:104px;line-height:.95">Every event.<br><i style="color:{c['soft']}">One link.</i></h2>
 <p style="font-size:32px;line-height:1.45;margin-top:36px;opacity:.92">Times, prices, directions and a daily forecast for everything confirmed in St. Johns County this month.</p>
@@ -102,6 +106,20 @@ def closing(d, n):
 <img class="abs" src="turtle-white.png" style="right:80px;top:690px;width:300px;opacity:.95">
 {waves(dict(DAY, accent='#3CB9BB', soft='#7FD8D6'),0,180)}
 <div class="foot" style="color:#fff;bottom:220px">'''+f'<img src="shelby.jpg"><div><div class="n">Shelby Hodges, Shelby Hodges Group</div><div class="s">Keller Williams Atlantic Partners St. Augustine</div></div></div>'
+
+def submit(d, n):
+    c = DAY
+    bubble = f'<svg width="420" height="340" viewBox="0 0 420 340"><path d="M40 20 H380 Q400 20 400 40 V230 Q400 250 380 250 H170 L100 315 L112 250 H40 Q20 250 20 230 V40 Q20 20 40 20Z" fill="{c["accent"]}"/>' + "".join(f'<circle cx="{x}" cy="135" r="22" fill="#fff"/>' for x in (130,210,290)) + '</svg>'
+    return f'''<div class="abs" style="inset:0;background:{c['bg']}"></div>
+<svg class="abs" style="right:-150px;top:-150px" width="560" height="560"><circle cx="280" cy="280" r="250" fill="{c['sun']}" opacity=".9"/></svg>
+<div class="brand" style="color:{c['accent']}"><img src="turtle-teal.png">SHG Social Scoop</div><div class="count" style="color:{c['ink']}">{n} / {n}</div>
+<div class="abs" style="right:70px;top:150px">{bubble}</div>
+<div class="abs" style="left:80px;right:80px;top:520px;color:{c['ink']}">
+<h2 class="serif" style="font-size:104px;line-height:.95">Know a local event<br><i style="color:{c['accent']}">we missed?</i></h2>
+<p style="font-size:34px;line-height:1.45;margin-top:34px;color:{c['sub']};max-width:880px">Send us a DM with the name, date and a link. We'll check it out.</p>
+<div style="margin-top:40px;display:inline-block;background:{c['accent']};color:#fff;font-weight:800;font-size:34px;padding:22px 34px;border-radius:999px">DM us</div>
+<p style="font-size:22px;margin-top:28px;color:{c['sub']}">We list events once we can confirm them on an official event page.</p></div>
+{waves(c,0,200)}<div class="foot" style="color:#fff;bottom:28px"><img src="shelby.jpg"><div><div class="n">Shelby Hodges, Shelby Hodges Group</div><div class="s">Keller Williams Atlantic Partners St. Augustine</div></div></div>'''
 
 def story(d):
     c = DAY
@@ -125,10 +143,11 @@ if __name__ == "__main__":
     d = json.load(open(sys.argv[1])); out = sys.argv[2]; os.makedirs(out, exist_ok=True)
     work = "/tmp/scoop_render"; os.makedirs(work, exist_ok=True)
     for f in ("shelby.jpg", "kit/turtle-teal.png", "kit/turtle-white.png"): shutil.copy(os.path.join(ROOT, f), os.path.join(work, os.path.basename(f)))
-    n = len(d["events"]) + 2; slug = d["slug"]
+    n = len(d["events"]) + 3; slug = d["slug"]
     render(cover(d, n), 1080, 1350, f"{out}/{slug}-01-cover.png", work)
     for i, e in enumerate(d["events"], 2):
         render(slide(e, i, n), 1080, 1350, f"{out}/{slug}-{i:02d}.png", work)
-    render(closing(d, n), 1080, 1350, f"{out}/{slug}-{n:02d}-link.png", work)
+    render(closing(d, n, n - 1), 1080, 1350, f"{out}/{slug}-{n-1:02d}-link.png", work)
+    render(submit(d, n), 1080, 1350, f"{out}/{slug}-{n:02d}-tips.png", work)
     render(story(d), 1080, 1920, f"{out}/{slug}-story.png", work)
     print("rendered", n, "slides + story to", out)
