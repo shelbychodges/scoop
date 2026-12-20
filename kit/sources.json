@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-20",
  "working": [
   {
    "source": "visitstaugustine.com/events/all?page=N",
@@ -59,6 +59,7 @@
   "Race sign-up sites"
  ],
  "notes": [
-  "Dec 13: Community Chanukah Celebration detail page says Tue Dec 8, not Dec 15. Removed. Always recheck dates on the detail page, not only the listing."
+  "Dec 13: Community Chanukah Celebration detail page says Tue Dec 8, not Dec 15. Removed. Always recheck dates on the detail page, not only the listing.",
+  "Dec 20: pages 10 and 11 fresh (Jan 20-30). Page 9 stale (Oct copy). Jan 12-19 only partly covered (Judy Collins, Chowder Fest). NYE fireworks detail page failed to load; kept prior record."
  ]
 }
