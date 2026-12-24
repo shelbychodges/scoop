@@ -123,7 +123,8 @@ def submit(d, n):
 
 def story(d):
     c = DAY
-    rows = "".join(f'<div style="padding:26px 0;border-top:2px solid rgba(14,59,64,.15);display:flex;gap:24px"><div style="flex:0 0 190px"><div style="font-weight:800;font-size:28px;color:{c["accent"]}">{E(e["day"])} {E(e["time"])}</div><div style="font-size:22px;color:{c["coral"]};font-weight:700;margin-top:4px">{E(e["price"]) if "free" in e["price"].lower() else ""}</div></div><div><div class="serif" style="font-size:50px;line-height:1;color:{c["ink"]};font-weight:700">{E(e["title"])}</div><div style="font-size:24px;color:{c["sub"]};margin-top:8px">{E(e["venue"])}</div></div></div>' for e in d["events"])
+    pad = 26 if len(d["events"]) <= 5 else 16
+    rows = "".join(f'<div style="padding:{pad}px 0;border-top:2px solid rgba(14,59,64,.15);display:flex;gap:24px"><div style="flex:0 0 190px"><div style="font-weight:800;font-size:28px;color:{c["accent"]}">{E(e["day"])} {E(e["time"])}</div><div style="font-size:22px;color:{c["coral"]};font-weight:700;margin-top:4px">{E(e["price"]) if "free" in e["price"].lower() else ""}</div></div><div><div class="serif" style="font-size:50px;line-height:1;color:{c["ink"]};font-weight:700">{E(e["title"])}</div><div style="font-size:24px;color:{c["sub"]};margin-top:8px">{E(e["venue"])}</div></div></div>' for e in d["events"])
     return f'''<div class="abs" style="inset:0;background:{c['bg']}"></div>
 <svg class="abs" style="right:-160px;top:-160px" width="620" height="620"><circle cx="310" cy="310" r="280" fill="{c['sun']}"/></svg>
 <div class="brand" style="color:{c['accent']};top:110px"><img src="{'turtle-white.png' if c is NIGHT else 'turtle-teal.png'}">SHG Social Scoop</div>
