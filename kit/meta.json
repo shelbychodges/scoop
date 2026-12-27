@@ -45,38 +45,18 @@
  },
  "lat": 29.8946,
  "lon": -81.3145,
- "updated": "2026-12-20",
- "tip": "New Year's Eve has two free fireworks shows, one downtown and one at Vilano Beach. If opera is more your speed, First Coast Opera's Elixir of Love plays Lewis Auditorium that night and again on Jan. 2, and up to two kids under 18 get in free with each adult ticket.",
+ "updated": "2026-12-27",
+ "tip": "Saturday, Jan. 2 is the last night for the aquarium's Nights of Lights Under the Sea, and the downtown lights run through Jan. 18. If you've been waiting for a quieter weeknight to see them, the second week of January is it.",
  "picks": [
   [
    "Farmers Market at the Classic Car Museum",
-   "2026-12-20",
+   "2026-12-27",
    "Sunday morning market next to the car museum. Free."
   ],
   [
-   "Farmers Market at Schooner's Seafood House",
-   "2026-12-20",
-   "Another Sunday market on the north end of town. Free."
-  ],
-  [
-   "Amphitheatre Farmers Market",
-   "2026-12-26",
-   "The Saturday market at the Amp, the day after Christmas. Free."
-  ],
-  [
    "Holiday Concerts by Old Town Trolley Tours",
-   "2026-12-26",
-   "Free outdoor holiday music by the Visitor Information Center: cello Saturday, flute duet Sunday."
-  ],
-  [
-   "Nights of Lights Under the Sea",
-   "2026-12-26",
-   "The aquarium lit up for the season on Saturday evenings."
-  ],
-  [
-   "Holiday Hootenanny",
-   "2026-12-26",
-   "Holiday improv comedy at Third Space Improv."
+   "2026-12-27",
+   "A free holiday flute duet outside the Visitor Information Center at 6."
   ],
   [
    "Gent Treadly featuring Stanley Jordan",
@@ -104,6 +84,11 @@
    "Donizetti's comic opera at Lewis Auditorium. Kids under 18 free with an adult."
   ],
   [
+   "Amphitheatre Farmers Market",
+   "2027-01-02",
+   "The first Saturday market of the new year at the Amp. Free."
+  ],
+  [
    "GTM Research Reserve: Guided Exploration Hike",
    "2027-01-02",
    "A free first-Saturday hike. Registration required, $3 parking."
@@ -114,9 +99,29 @@
    "First-Saturday living history at Fort Mose."
   ],
   [
+   "Nights of Lights Under the Sea",
+   "2027-01-02",
+   "Last Saturday for the snorkeling Santa at the aquarium."
+  ],
+  [
    "Goldpine",
    "2027-01-02",
    "Americana and folk duo in the Cafe Eleven listening room."
+  ],
+  [
+   "Words and Music: Country Music Classics",
+   "2027-01-07",
+   "A free afternoon of country classics at the Waterworks."
+  ],
+  [
+   "Jimmy Jam BBQ Slam & Car Show",
+   "2027-01-09",
+   "Barbecue, a car show and a kids zone at the fairgrounds. Kids 10 and under free."
+  ],
+  [
+   "GTM Research Reserve: Family Seining",
+   "2027-01-09",
+   "Pull a seine net through Guana Lake with a naturalist. Free; registration required."
   ]
  ],
  "openings": [],

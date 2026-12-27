@@ -105,28 +105,6 @@
   "id": "e5"
  },
  {
-  "title": "The Christmas Market at Colonial Quarter",
-  "date": "2026-11-21",
-  "end_date": "2026-12-24",
-  "time": "Daily from 5:00 p.m.",
-  "venue": "Colonial Quarter",
-  "address": "",
-  "city": "St. Augustine",
-  "category": "Festivals & Markets",
-  "price": "$5 ages 14+; 13 and under free",
-  "description": "Nightly holiday market through Christmas Eve.",
-  "url": "https://www.visitstaugustine.com/event/nights-lights-holiday-market",
-  "source": "visitstaugustine.com",
-  "tags": [
-   "kids",
-   "outdoor"
-  ],
-  "ages": [],
-  "section": "main",
-  "ongoing": true,
-  "id": "e6"
- },
- {
   "title": "Holiday Concerts by Old Town Trolley Tours",
   "date": "2026-11-22",
   "end_date": "2026-12-31",
@@ -147,7 +125,7 @@
   "ages": [],
   "section": "main",
   "ongoing": true,
-  "id": "e7"
+  "id": "e6"
  },
  {
   "title": "Villa Zorayda Holiday and Candlelight Tours",
@@ -168,7 +146,7 @@
   "ages": [],
   "section": "main",
   "ongoing": true,
-  "id": "e8"
+  "id": "e7"
  },
  {
   "title": "Venardos Circus: Alice",
@@ -189,116 +167,7 @@
   "ages": [],
   "section": "main",
   "ongoing": true,
-  "id": "e9"
- },
- {
-  "title": "A Very Grinchy Comedy Show",
-  "date": "2026-12-26",
-  "end_date": "2026-12-26",
-  "time": "10:30 p.m. to midnight",
-  "venue": "Third Space Improv",
-  "address": "",
-  "city": "St. Augustine",
-  "category": "Nightlife",
-  "price": "See event page",
-  "description": "Late-night holiday comedy.",
-  "url": "https://www.visitstaugustine.com/event/very-grinchy-comedy-show",
-  "source": "visitstaugustine.com",
-  "tags": [
-   "recurring"
-  ],
-  "ages": [],
-  "section": "main",
-  "ongoing": false,
-  "id": "e10"
- },
- {
-  "title": "Amphitheatre Farmers Market",
-  "date": "2026-12-26",
-  "end_date": "2026-12-26",
-  "time": "8:30 a.m. to 12:30 p.m.",
-  "venue": "St. Augustine Amphitheatre",
-  "address": "",
-  "city": "St. Augustine",
-  "category": "Festivals & Markets",
-  "price": "Free",
-  "description": "Weekly Saturday market.",
-  "url": "https://www.visitstaugustine.com/event/st-augustine-amphitheatre-farmers-market",
-  "source": "visitstaugustine.com",
-  "tags": [
-   "outdoor",
-   "kids",
-   "recurring"
-  ],
-  "ages": [],
-  "section": "main",
-  "ongoing": false,
-  "id": "e11"
- },
- {
-  "title": "Holiday Hootenanny",
-  "date": "2026-12-26",
-  "end_date": "2026-12-26",
-  "time": "8:00 p.m.",
-  "venue": "Third Space Improv",
-  "address": "",
-  "city": "St. Augustine",
-  "category": "Nightlife",
-  "price": "$17 in advance, $20 at the door",
-  "description": "Holiday improv comedy.",
-  "url": "https://www.visitstaugustine.com/event/holiday-hootenanny",
-  "source": "visitstaugustine.com",
-  "tags": [
-   "recurring"
-  ],
-  "ages": [],
-  "section": "main",
-  "ongoing": false,
-  "id": "e12"
- },
- {
-  "title": "Magic Hideaway: Magic Show",
-  "date": "2026-12-26",
-  "end_date": "2026-12-26",
-  "time": "6:00 p.m.",
-  "venue": "Casa Monica Resort",
-  "address": "",
-  "city": "St. Augustine",
-  "category": "Arts & Theater",
-  "price": "See event page",
-  "description": "Close-up magic show.",
-  "url": "https://www.visitstaugustine.com/event/magic-hideaway",
-  "source": "visitstaugustine.com",
-  "tags": [
-   "date",
-   "recurring"
-  ],
-  "ages": [],
-  "section": "main",
-  "ongoing": false,
-  "id": "e13"
- },
- {
-  "title": "Nights of Lights Under the Sea",
-  "date": "2026-12-26",
-  "end_date": "2026-12-26",
-  "time": "4:30 to 7:30 p.m.",
-  "venue": "St. Augustine Aquarium",
-  "address": "",
-  "city": "St. Augustine",
-  "category": "Family & Kids",
-  "price": "$10 adults, $5 children",
-  "description": "A snorkeling Santa and mermaids at the St. Augustine Aquarium on Saturday evenings.",
-  "url": "https://www.visitstaugustine.com/event/nights-lights-under-sea",
-  "source": "visitstaugustine.com",
-  "tags": [
-   "kids",
-   "recurring"
-  ],
-  "ages": [],
-  "section": "main",
-  "ongoing": false,
-  "id": "e14"
+  "id": "e8"
  },
  {
   "title": "Farmers Market at Schooner's Seafood House",
@@ -320,7 +189,7 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
-  "id": "e15"
+  "id": "e9"
  },
  {
   "title": "Farmers Market at the Classic Car Museum",
@@ -342,7 +211,7 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
-  "id": "e16"
+  "id": "e10"
  },
  {
   "title": "Gent Treadly featuring Stanley Jordan",
@@ -363,7 +232,7 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
-  "id": "e17"
+  "id": "e11"
  },
  {
   "title": "Improv Jam",
@@ -384,7 +253,7 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
-  "id": "e18"
+  "id": "e12"
  },
  {
   "title": "Waltz Lessons at Arnold's Lounge",
@@ -405,7 +274,7 @@
   "ages": [],
   "section": "bar_weekly",
   "ongoing": false,
-  "id": "e19"
+  "id": "e13"
  },
  {
   "title": "Guided Tour of Flagler's Hotel Alcazar",
@@ -426,7 +295,7 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
-  "id": "e20"
+  "id": "e14"
  },
  {
   "title": "Line Dancing at Arnold's Lounge",
@@ -447,7 +316,7 @@
   "ages": [],
   "section": "bar_weekly",
   "ongoing": false,
-  "id": "e21"
+  "id": "e15"
  },
  {
   "title": "Wednesday Pier Farmers Market",
@@ -470,7 +339,7 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
-  "id": "e22"
+  "id": "e16"
  },
  {
   "title": "First Coast Opera: The Elixir of Love",
@@ -492,7 +361,7 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
-  "id": "e23"
+  "id": "e17"
  },
  {
   "title": "Light Up the Night New Year's Eve Fireworks",
@@ -514,7 +383,7 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
-  "id": "e24"
+  "id": "e18"
  },
  {
   "title": "Vilano Beach New Year's Eve Fireworks",
@@ -535,7 +404,7 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
-  "id": "e25"
+  "id": "e19"
  },
  {
   "title": "A Very Grinchy Comedy Show",
@@ -556,7 +425,7 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
-  "id": "e26"
+  "id": "e20"
  },
  {
   "title": "Amphitheatre Farmers Market",
@@ -579,7 +448,7 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
-  "id": "e27"
+  "id": "e21"
  },
  {
   "title": "First Coast Opera: The Elixir of Love",
@@ -601,7 +470,7 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
-  "id": "e28"
+  "id": "e22"
  },
  {
   "title": "Fort Mose Militia Muster",
@@ -624,7 +493,7 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
-  "id": "e29"
+  "id": "e23"
  },
  {
   "title": "GTM Research Reserve: Guided Exploration Hike",
@@ -646,7 +515,7 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
-  "id": "e30"
+  "id": "e24"
  },
  {
   "end_date": "2027-01-02",
@@ -668,7 +537,7 @@
   "price": "Tickets $26.05 to $38.28",
   "description": "Kassie and Benjamin Wilson play Americana and folk songs in the Cafe Eleven listening room.",
   "url": "https://www.visitstaugustine.com/event/goldpine",
-  "id": "e31"
+  "id": "e25"
  },
  {
   "title": "Holiday Hootenanny",
@@ -689,7 +558,7 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
-  "id": "e32"
+  "id": "e26"
  },
  {
   "title": "Magic Hideaway: Magic Show",
@@ -711,7 +580,7 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
-  "id": "e33"
+  "id": "e27"
  },
  {
   "title": "Nights of Lights Under the Sea",
@@ -733,7 +602,7 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
-  "id": "e34"
+  "id": "e28"
  },
  {
   "end_date": "2027-01-02",
@@ -755,7 +624,7 @@
   "price": "Registration $35 per person",
   "description": "A New Year footrace with 2, 4 and 6 mile options, followed by live music at the pub.",
   "url": "https://www.visitstaugustine.com/event/wobbly-whale-2-4-and-6-mile-hustle",
-  "id": "e35"
+  "id": "e29"
  },
  {
   "title": "Farmers Market at Schooner's Seafood House",
@@ -777,7 +646,7 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
-  "id": "e36"
+  "id": "e30"
  },
  {
   "title": "Farmers Market at the Classic Car Museum",
@@ -799,7 +668,29 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
-  "id": "e37"
+  "id": "e31"
+ },
+ {
+  "title": "Carolyn Wonderland",
+  "date": "2027-01-05",
+  "end_date": "2027-01-05",
+  "time": "8:00 p.m. (doors 7:00)",
+  "venue": "Cafe Eleven",
+  "address": "501 A1A Beach Blvd, St. Augustine, FL 32080",
+  "city": "St. Augustine Beach",
+  "category": "Music",
+  "price": "Tickets $32.28 to $49.30; $5 door fee under 21",
+  "description": "Houston blues singer-songwriter Carolyn Wonderland in the Cafe Eleven listening room.",
+  "url": "https://www.visitstaugustine.com/event/carolyn-wonderland",
+  "source": "visitstaugustine.com",
+  "tags": [
+   "music",
+   "date"
+  ],
+  "ages": [],
+  "section": "main",
+  "ongoing": false,
+  "id": "e32"
  },
  {
   "title": "Improv Jam",
@@ -820,7 +711,28 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
-  "id": "e38"
+  "id": "e33"
+ },
+ {
+  "title": "George Lynch",
+  "date": "2027-01-06",
+  "end_date": "2027-01-06",
+  "time": "8:00 p.m. (doors 7:00)",
+  "venue": "Cafe Eleven",
+  "address": "501 A1A Beach Blvd, St. Augustine, FL 32080",
+  "city": "St. Augustine Beach",
+  "category": "Music",
+  "price": "Tickets $49.20 to $227.49; $5 door fee under 21",
+  "description": "Guitarist George Lynch plays Dokken songs with vocalists from XYZ.",
+  "url": "https://www.visitstaugustine.com/event/george-lynch",
+  "source": "visitstaugustine.com",
+  "tags": [
+   "music"
+  ],
+  "ages": [],
+  "section": "main",
+  "ongoing": false,
+  "id": "e34"
  },
  {
   "title": "Guided Tour of Flagler's Hotel Alcazar",
@@ -841,7 +753,7 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
-  "id": "e39"
+  "id": "e35"
  },
  {
   "title": "Line Dancing at Arnold's Lounge",
@@ -862,7 +774,7 @@
   "ages": [],
   "section": "bar_weekly",
   "ongoing": false,
-  "id": "e40"
+  "id": "e36"
  },
  {
   "title": "St. Augustine Film Festival",
@@ -883,7 +795,7 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
-  "id": "e41"
+  "id": "e37"
  },
  {
   "title": "Wednesday Pier Farmers Market",
@@ -906,7 +818,7 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
-  "id": "e42"
+  "id": "e38"
  },
  {
   "end_date": "2027-01-24",
@@ -927,7 +839,50 @@
   "price": "$25 to $40 plus fees",
   "description": "Limelight Theatre stages the musical about two small-town lovers whose chase for fame turns to crime.",
   "url": "https://www.visitstaugustine.com/event/limelight-theatre-bonnie-clyde-musical",
-  "id": "e43"
+  "id": "e39"
+ },
+ {
+  "title": "Donna the Buffalo",
+  "date": "2027-01-07",
+  "end_date": "2027-01-07",
+  "time": "7:30 p.m. (doors 6:00)",
+  "venue": "Ponte Vedra Concert Hall",
+  "address": "1050 A1A N, Ponte Vedra Beach, FL 32082",
+  "city": "Ponte Vedra",
+  "category": "Music",
+  "price": "Tickets $40.71 to $74.74",
+  "description": "The New York band Donna the Buffalo, together since 1989.",
+  "url": "https://www.visitstaugustine.com/event/donna-buffalo-0",
+  "source": "visitstaugustine.com",
+  "tags": [
+   "music",
+   "date"
+  ],
+  "ages": [],
+  "section": "main",
+  "ongoing": false,
+  "id": "e40"
+ },
+ {
+  "title": "Words and Music: Country Music Classics",
+  "date": "2027-01-07",
+  "end_date": "2027-01-07",
+  "time": "1:00 to 2:00 p.m.",
+  "venue": "The Waterworks",
+  "address": "184 San Marco Ave, St. Augustine, FL 32084",
+  "city": "St. Augustine",
+  "category": "Music",
+  "price": "Free",
+  "description": "Duet Again plays country classics with stories from Grand Ole Opry stars. Park in the Main Library lot.",
+  "url": "https://www.visitstaugustine.com/event/words-and-music-series-emma-lorri-gill-margie-nelson",
+  "source": "visitstaugustine.com",
+  "tags": [
+   "music"
+  ],
+  "ages": [],
+  "section": "main",
+  "ongoing": false,
+  "id": "e41"
  },
  {
   "title": "Classic Comedy Night",
@@ -948,7 +903,7 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
-  "id": "e44"
+  "id": "e42"
  },
  {
   "title": "Ponte Vedra Farmers Market",
@@ -970,7 +925,7 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
-  "id": "e45"
+  "id": "e43"
  },
  {
   "title": "A Very Grinchy Comedy Show",
@@ -991,7 +946,7 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
-  "id": "e46"
+  "id": "e44"
  },
  {
   "title": "Amphitheatre Farmers Market",
@@ -1014,7 +969,7 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
-  "id": "e47"
+  "id": "e45"
  },
  {
   "end_date": "2027-01-09",
@@ -1036,7 +991,7 @@
   "price": "Tickets $32.28 to $54.78",
   "description": "Folk singer-songwriter David Wilcox plays the Cafe Eleven listening room.",
   "url": "https://www.visitstaugustine.com/event/david-wilcox-0",
-  "id": "e48"
+  "id": "e46"
  },
  {
   "end_date": "2027-01-09",
@@ -1058,7 +1013,7 @@
   "price": "Free; $3 per vehicle parking; registration required",
   "description": "A naturalist leads families in pulling a seine net through Guana Lake to see fish and crabs up close.",
   "url": "https://www.visitstaugustine.com/event/gtm-family-seining",
-  "id": "e49"
+  "id": "e47"
  },
  {
   "end_date": "2027-01-09",
@@ -1081,7 +1036,7 @@
   "price": "Tickets $20; kids 10 and under free; BBQ tasting tickets $1 (check event page)",
   "description": "A barbecue competition and car show with live music, cornhole and a kids zone, raising money for neighbors in need.",
   "url": "https://www.visitstaugustine.com/event/jimmy-jam-bbq-slam-car-show",
-  "id": "e50"
+  "id": "e48"
  },
  {
   "title": "Magic Hideaway: Magic Show",
@@ -1103,7 +1058,7 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
-  "id": "e51"
+  "id": "e49"
  },
  {
   "end_date": "2027-01-10",
@@ -1124,7 +1079,7 @@
   "price": "Tickets $37.15 to $47.50; $5 door fee under 21",
   "description": "Comedian Big Ed headlines an interactive comedy show with guests, aimed at ages 18 and up.",
   "url": "https://www.visitstaugustine.com/event/big-ed-and-friends",
-  "id": "e52"
+  "id": "e50"
  },
  {
   "end_date": "2027-01-10",
@@ -1146,7 +1101,7 @@
   "price": "Tickets $58.46 to $103.82",
   "description": "Pop and soul singer Danny Gokey performs at the Ponte Vedra Concert Hall.",
   "url": "https://www.visitstaugustine.com/event/danny-gokey",
-  "id": "e53"
+  "id": "e51"
  },
  {
   "title": "Farmers Market at Schooner's Seafood House",
@@ -1168,7 +1123,7 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
-  "id": "e54"
+  "id": "e52"
  },
  {
   "end_date": "2027-01-10",
@@ -1190,7 +1145,7 @@
   "price": "Free, donations accepted",
   "description": "A monthly folk concert at Stetson Kennedy's former home.",
   "url": "https://www.visitstaugustine.com/event/second-sundays-stetsons",
-  "id": "e55"
+  "id": "e53"
  },
  {
   "end_date": "2027-01-11",
@@ -1212,7 +1167,7 @@
   "price": "Tickets $38.81 to $61.07",
   "description": "Carbon Leaf plays a mix of Americana, Celtic and indie rock.",
   "url": "https://www.visitstaugustine.com/event/carbon-leaf",
-  "id": "e56"
+  "id": "e54"
  },
  {
   "title": "Judy Collins",
@@ -1234,7 +1189,7 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
-  "id": "e57"
+  "id": "e55"
  },
  {
   "title": "CPS Chowder Festival",
@@ -1256,6 +1211,180 @@
   "ages": [],
   "section": "main",
   "ongoing": false,
+  "id": "e56"
+ },
+ {
+  "title": "Tinsley Ellis",
+  "date": "2027-01-20",
+  "end_date": "2027-01-20",
+  "time": "8:00 p.m. (doors 7:00)",
+  "venue": "Cafe Eleven",
+  "address": "501 A1A Beach Blvd, St. Augustine, FL 32080",
+  "city": "St. Augustine Beach",
+  "category": "Music",
+  "price": "Tickets $44.38 to $61.07",
+  "description": "Solo blues guitar from Atlanta-born Tinsley Ellis.",
+  "url": "https://www.visitstaugustine.com/event/tinsley-ellis-0",
+  "source": "visitstaugustine.com",
+  "tags": [
+   "music",
+   "date"
+  ],
+  "ages": [],
+  "section": "main",
+  "ongoing": false,
+  "id": "e57"
+ },
+ {
+  "title": "Karla Bonoff",
+  "date": "2027-01-21",
+  "end_date": "2027-01-21",
+  "time": "7:30 p.m. (doors 6:00)",
+  "venue": "Ponte Vedra Concert Hall",
+  "address": "1050 A1A N, Ponte Vedra Beach, FL 32082",
+  "city": "Ponte Vedra",
+  "category": "Music",
+  "price": "Tickets $42.42 to $71.90",
+  "description": "Singer-songwriter Karla Bonoff plays her well-known songs.",
+  "url": "https://www.visitstaugustine.com/event/karla-bonoff-0",
+  "source": "visitstaugustine.com",
+  "tags": [
+   "music",
+   "date"
+  ],
+  "ages": [],
+  "section": "main",
+  "ongoing": false,
   "id": "e58"
+ },
+ {
+  "title": "Damon Fowler",
+  "date": "2027-01-23",
+  "end_date": "2027-01-23",
+  "time": "8:00 p.m. (doors 7:00)",
+  "venue": "Cafe Eleven",
+  "address": "501 A1A Beach Blvd, St. Augustine, FL 32080",
+  "city": "St. Augustine Beach",
+  "category": "Music",
+  "price": "Tickets $19.93 to $38.28; $5 door fee under 21",
+  "description": "Florida singer-songwriter and guitarist Damon Fowler plays soul, blues and rock.",
+  "url": "https://www.visitstaugustine.com/event/damon-fowler",
+  "source": "visitstaugustine.com",
+  "tags": [
+   "music"
+  ],
+  "ages": [],
+  "section": "main",
+  "ongoing": false,
+  "id": "e59"
+ },
+ {
+  "title": "GTM Reserve Beach Cleanup",
+  "date": "2027-01-23",
+  "end_date": "2027-01-23",
+  "time": "9:00 to 11:00 a.m.",
+  "venue": "GTM Research Reserve Visitor Center",
+  "address": "505 Guana River Rd, Ponte Vedra Beach, FL 32082",
+  "city": "Ponte Vedra",
+  "category": "Outdoors & Nature",
+  "price": "No admission listed; no signup required",
+  "description": "A fourth-Saturday volunteer beach cleanup. Buckets, bags and gloves provided.",
+  "url": "https://www.visitstaugustine.com/event/gtm-reserve-beach-cleanup",
+  "source": "visitstaugustine.com",
+  "tags": [
+   "outdoor",
+   "kids"
+  ],
+  "ages": [],
+  "section": "main",
+  "ongoing": false,
+  "id": "e60"
+ },
+ {
+  "title": "Sons of Cream",
+  "date": "2027-01-23",
+  "end_date": "2027-01-23",
+  "time": "8:00 p.m. (doors 6:30)",
+  "venue": "Ponte Vedra Concert Hall",
+  "address": "1050 A1A N, Ponte Vedra Beach, FL 32082",
+  "city": "Ponte Vedra",
+  "category": "Music",
+  "price": "Tickets $44.69 to $80.97",
+  "description": "Kofi Baker, Malcolm Bruce and Will Johns play a tribute to Cream.",
+  "url": "https://www.visitstaugustine.com/event/sons-cream",
+  "source": "visitstaugustine.com",
+  "tags": [
+   "music",
+   "date"
+  ],
+  "ages": [],
+  "section": "main",
+  "ongoing": false,
+  "id": "e61"
+ },
+ {
+  "title": "South Carolina Ballet: Sleeping Beauty",
+  "date": "2027-01-23",
+  "end_date": "2027-01-23",
+  "time": "7:30 to 9:30 p.m.",
+  "venue": "Lewis Auditorium",
+  "address": "14 Granada St, St. Augustine, FL 32084",
+  "city": "St. Augustine",
+  "category": "Arts & Theater",
+  "price": "$45 per person",
+  "description": "South Carolina Ballet performs Sleeping Beauty, presented by the EMMA Concert Association.",
+  "url": "https://www.visitstaugustine.com/event/emma-concert-assoc-south-carolina-ballet",
+  "source": "visitstaugustine.com",
+  "tags": [
+   "kids",
+   "date"
+  ],
+  "ages": [],
+  "section": "main",
+  "ongoing": false,
+  "id": "e62"
+ },
+ {
+  "title": "Mean Mary",
+  "date": "2027-01-24",
+  "end_date": "2027-01-24",
+  "time": "8:00 p.m. (doors 7:00)",
+  "venue": "Cafe Eleven",
+  "address": "501 A1A Beach Blvd, St. Augustine, FL 32080",
+  "city": "St. Augustine Beach",
+  "category": "Music",
+  "price": "Tickets $26.05 to $38.28",
+  "description": "Mean Mary plays genre-crossing music in the Cafe Eleven listening room.",
+  "url": "https://www.visitstaugustine.com/event/mean-mary",
+  "source": "visitstaugustine.com",
+  "tags": [
+   "music"
+  ],
+  "ages": [],
+  "section": "main",
+  "ongoing": false,
+  "id": "e63"
+ },
+ {
+  "title": "Micky Dolenz",
+  "date": "2027-01-24",
+  "end_date": "2027-01-24",
+  "time": "7:00 p.m. (doors 5:30)",
+  "venue": "Ponte Vedra Concert Hall",
+  "address": "1050 A1A N, Ponte Vedra Beach, FL 32082",
+  "city": "Ponte Vedra",
+  "category": "Music",
+  "price": "Tickets $80.57 to $159.95",
+  "description": "Micky Dolenz, lead vocalist on many Monkees songs, in concert.",
+  "url": "https://www.visitstaugustine.com/event/micky-dolenz",
+  "source": "visitstaugustine.com",
+  "tags": [
+   "music",
+   "date"
+  ],
+  "ages": [],
+  "section": "main",
+  "ongoing": false,
+  "id": "e64"
  }
 ]
